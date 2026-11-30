@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0020-valid-parentheses) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0232-implement-queue-using-stacks) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -217,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0232-implement-queue-using-stacks) |
 | [1357-apply-discount-every-n-orders](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
