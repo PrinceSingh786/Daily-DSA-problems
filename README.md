@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0020-valid-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
