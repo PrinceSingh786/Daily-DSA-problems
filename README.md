@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0735-asteroid-collision) |
 | [1357-apply-discount-every-n-orders](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0735-asteroid-collision) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Ordered Set
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0735-asteroid-collision) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
 |  |
