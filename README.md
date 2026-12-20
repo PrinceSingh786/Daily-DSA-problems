@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0054-spiral-matrix) |
 | [0057-insert-interval](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0057-insert-interval) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0054-spiral-matrix) |
 | [3665-twisted-mirror-path-count](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3665-twisted-mirror-path-count) |
 ## Math
 |  |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0735-asteroid-collision) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
