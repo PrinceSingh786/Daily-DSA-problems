@@ -1,16 +1,15 @@
 class Solution {
     public int minInsertions(String s) {
-        int open = 0, ans = 0;
-        for (int i = 0; i < s.length(); i++) {
-            if (s.charAt(i) == '(') open++;
+        int open = 0 , cnt = 0 , n =s.length();
+        for(int i=0;i<n;i++){
+            char c= s.charAt(i);
+            if(c=='(')open++;
             else {
-                if (i + 1 < s.length() && s.charAt(i + 1) == ')') i++;
-                else ans++;
-
-                if (open > 0) open--;
-                else ans++;
+                if(open>0)open--;else cnt++;
+                if(i+1<n && s.charAt(i+1)==')')i++;
+                else cnt++;
             }
         }
-        return ans + open * 2;
+        return open*2+cnt;
     }
 }
