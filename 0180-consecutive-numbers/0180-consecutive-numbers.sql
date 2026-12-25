@@ -1,7 +1,7 @@
 # Write your MySQL query statement below
-SELECT DISTINCT l1.num AS ConsecutiveNums
-FROM Logs l1
-JOIN Logs l2 ON l1.id = l2.id - 1
-JOIN Logs l3 ON l2.id = l3.id - 1
-WHERE l1.num = l2.num
-AND l2.num = l3.num;
+Select DISTINCT num as ConsecutiveNums from (
+    select num,
+     Lag(num,1,-1) over (ORDER BY id) as prev1,
+     Lag(num,2,-1) over (ORDER BY id) as prev2
+     from Logs
+) as T where num=prev1 AND num=prev2;
