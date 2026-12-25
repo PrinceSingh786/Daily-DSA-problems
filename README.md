@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0020-valid-parentheses) |
+| [0402-remove-k-digits](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0402-remove-k-digits) |
 | [1143-longest-common-subsequence](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1143-longest-common-subsequence) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1844-replace-all-digits-with-characters) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0402-remove-k-digits) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0735-asteroid-collision) |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0907-sum-of-subarray-minimums) |
