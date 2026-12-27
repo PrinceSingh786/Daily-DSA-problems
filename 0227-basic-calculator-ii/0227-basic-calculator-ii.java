@@ -1,37 +1,22 @@
-public class Solution {
+class Solution {
     public int calculate(String s) {
-        int len;
-        if (s == null || (len = s.length()) == 0)
-            return 0;
-        Stack<Integer> stack = new Stack<Integer>();
-        int num = 0;
-        char sign = '+';
-        for (int i = 0; i < len; i++) {
-            if (Character.isDigit(s.charAt(i))) {
-                num = num * 10 + s.charAt(i) - '0';
+        if(s==null || s.length()==0)return 0;
+        Stack<Integer> st = new Stack<>();
+        int i= 0 , num = 0;
+        char sign ='+';
+        for(char c:s.toCharArray()){
+            if(Character.isDigit(c))num = num*10+(c-'0');
+            if((c!=' ' && !Character.isDigit(c)) || i==s.length()-1){
+                if(sign=='+')st.push(num);
+                else if(sign=='-')st.push(-num);
+                else if(sign=='*')st.push(st.pop()*num);
+                else if(sign=='/')st.push(st.pop()/num);
+                sign = c; num =0;
             }
-            if ((!Character.isDigit(s.charAt(i)) && ' ' != s.charAt(i)) || i == len - 1) {
-                if (sign == '-') {
-                    stack.push(-num);
-                }
-                if (sign == '+') {
-                    stack.push(num);
-                }
-                if (sign == '*') {
-                    stack.push(stack.pop() * num);
-                }
-                if (sign == '/') {
-                    stack.push(stack.pop() / num);
-                }
-                sign = s.charAt(i);
-                num = 0;
-            }
+            i++;
         }
-
-        int re = 0;
-        for (int i : stack) {
-            re += i;
-        }
-        return re;
+        int res = 0;
+        for(int x:st)res+= x;
+        return res;
     }
 }
