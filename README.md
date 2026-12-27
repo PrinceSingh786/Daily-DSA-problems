@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0020-valid-parentheses) |
+| [0224-basic-calculator](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0224-basic-calculator) |
 | [0402-remove-k-digits](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0402-remove-k-digits) |
 | [1143-longest-common-subsequence](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1143-longest-common-subsequence) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0224-basic-calculator](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0224-basic-calculator) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0672-bulb-switcher-ii) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0020-valid-parentheses) |
+| [0224-basic-calculator](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0232-implement-queue-using-stacks) |
 | [0402-remove-k-digits](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0402-remove-k-digits) |
@@ -282,4 +285,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0672-bulb-switcher-ii) |
+## Recursion
+|  |
+| ------- |
+| [0224-basic-calculator](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0224-basic-calculator) |
 <!---LeetCode Topics End-->
