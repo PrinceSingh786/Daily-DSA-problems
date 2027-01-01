@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0054-spiral-matrix) |
 | [0057-insert-interval](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0057-insert-interval) |
 | [0300-longest-increasing-subsequence](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0496-next-greater-element-i) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0322-coin-change) |
 | [0907-sum-of-subarray-minimums](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0907-sum-of-subarray-minimums) |
 | [1143-longest-common-subsequence](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1143-longest-common-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0322-coin-change) |
 | [0672-bulb-switcher-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0672-bulb-switcher-ii) |
 ## Recursion
 |  |
@@ -305,4 +308,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0980-unique-paths-iii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
