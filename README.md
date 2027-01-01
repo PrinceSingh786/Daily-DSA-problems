@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0735-asteroid-collision) |
 | [0907-sum-of-subarray-minimums](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0907-sum-of-subarray-minimums) |
+| [0980-unique-paths-iii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0980-unique-paths-iii) |
 | [1357-apply-discount-every-n-orders](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0672-bulb-switcher-ii) |
+| [0980-unique-paths-iii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0980-unique-paths-iii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0054-spiral-matrix) |
+| [0980-unique-paths-iii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0980-unique-paths-iii) |
 | [3665-twisted-mirror-path-count](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/3665-twisted-mirror-path-count) |
 ## Math
 |  |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0037-sudoku-solver) |
+| [0980-unique-paths-iii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0980-unique-paths-iii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -297,4 +301,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0224-basic-calculator) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/PrinceSingh786/Daily-DSA-problems/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
